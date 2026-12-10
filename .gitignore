@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+cptest/data/
+cptest/pred*/

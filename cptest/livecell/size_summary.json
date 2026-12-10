@@ -1,0 +1,50 @@
+{
+ "A172": {
+  "number_human": 4.46,
+  "size_human": 1.15,
+  "number_model": 4.07,
+  "size_model": 1.12
+ },
+ "BT474": {
+  "number_human": 2.09,
+  "size_human": 1.11,
+  "number_model": 1.78,
+  "size_model": 1.24
+ },
+ "BV2": {
+  "number_human": 15.72,
+  "size_human": 0.77,
+  "number_model": 14.06,
+  "size_model": 0.86
+ },
+ "Huh7": {
+  "number_human": 1.02,
+  "size_human": 1.79,
+  "number_model": 1.07,
+  "size_model": 1.74
+ },
+ "MCF7": {
+  "number_human": 8.69,
+  "size_human": 0.67,
+  "number_model": 6.67,
+  "size_model": 0.65
+ },
+ "SHSY5Y": {
+  "number_human": 6.31,
+  "size_human": 1.2,
+  "number_model": 4.66,
+  "size_model": 1.31
+ },
+ "SKOV3": {
+  "number_human": 4.6,
+  "size_human": 0.81,
+  "number_model": 4.08,
+  "size_model": 0.85
+ },
+ "SkBr3": {
+  "number_human": 3.1,
+  "size_human": 1.2,
+  "number_model": 2.61,
+  "size_model": 1.16
+ }
+}
