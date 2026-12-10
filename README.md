@@ -106,7 +106,3 @@ The scripts were written as working scripts and keep the paths they were run wit
 - Plotting scripts write to `cptest/slides/img/`; copies of the outputs are in `cptest/figures/`.
 
 The included JSON files hold every number reported above. The plotting scripts also draw example image tiles, so they need the image data and the example outputs written by the run scripts.
-
-## Not reproduced
-
-The paper's image-restoration and CellSAM comparisons and its fine-tuning experiments (Figs. 4 and 5) are outside the scope of this project. Agreement with the paper's Fig. 3 was judged against the published curves, since the paper does not print those values.
